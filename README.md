@@ -6,7 +6,7 @@
  [ RESEARCH ARCHIVE // SYSTEM REVERSE DIRECTORY ]
 
 ```
-
+Joing Dissusion Channel: [Discord](https://discord.gg/zs6jDpu9KE)
 ---
 
 ### `[ ACCESS LEVEL: CLASSIFIED // INTERNAL RESEARCH ARCHIVE ]`
@@ -33,24 +33,9 @@ root/
 | Modul Sasaran | Kategori Analisis | Status Catatan | Pautan Rujukan / Lokasi |
 | --- | --- | --- | --- |
 | **01. SeeMusic** | Analisis Binari & Pengesahan Versi | `DOCUMENTED` | [`SeeMusic v9.1.3.md`](https://github.com/AgentHitmanFaris/Crack/blob/Stable/SeeMusic/SeeMusic%20v9.1.3.md) |
-| **02. AnthemScore** | Pemprosesan Spektral & Audio-to-MIDI | `STANDBY` | `./AnthemScore/` |
+| **02. AnthemScore** | Pemprosesan Spektral & Audio-to-MIDI | `STANDBY` | [`AnthemScore`](https://github.com/AgentHitmanFaris/Crack/blob/Stable/AnthmeScore/6.4.0.md) |
 
 ---
-
-### `0x02 // RINGKASAN REKOD KAJIAN (RESEARCH DOSSIERS)`
-
-#### `[ENTRY-01] // SeeMusic (v9.13)`
-
-* **Vektor Analisis:** Kajian struktur binaan, pengesahan modul perisian, dan titik interaksi sistem tempatan.
-* **Fail Dokumentasi:** Rujuk analisis terperinci pada [`SeeMusic v9.1.3.md`](https://github.com/AgentHitmanFaris/Crack/blob/Stable/SeeMusic/SeeMusic%20v9.1.3.md).
-
-#### `[ENTRY-02] // AnthemScore`
-
-* **Vektor Analisis:** Analisis pemprosesan algoritma spektrogram dan pengekstrakan notasi muzik (Audio-to-Score).
-* **Status Semasa:** Menunggu penstrukturan nota dan pengesahan corak pemprosesan tempatan.
-
----
-
 ### `0x03 // NOTA OPERASI`
 
 ```
