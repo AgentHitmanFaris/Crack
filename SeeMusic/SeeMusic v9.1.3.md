@@ -11,7 +11,7 @@
 
 This document details the reverse engineering findings, memory hook specifications, asset modifications, and binary architecture discovered in **SeeMusic** (64-bit Unity IL2CPP). 
 
-The findings are implemented inside the direct in-place kernel patcher [`SeeMusic_Render_Patcher_GUI.au3`](SeeMusic_Render_Patcher_GUI.au3), enabling:
+The findings are implemented inside the direct in-place kernel patcher, enabling:
 1. **Unlimited 27-Hour Video Renders (97,200.0s)** (Bypassing the standard 60-second trial restriction).
 2. **100% Watermark Neutralization** (Zero-alpha textures and disabled rendering loops).
 3. **Pro Export Modal Suppression** (Bypassing the *"Unlock SeeMusic Pro"* / *"Render Free with Watermark"* upsell modal, opening export settings directly).
