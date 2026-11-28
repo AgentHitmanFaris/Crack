@@ -32,8 +32,8 @@ root/
 
 | Modul Sasaran | Kategori Analisis | Status Catatan | Pautan Rujukan / Lokasi |
 | --- | --- | --- | --- |
-| **01. SeeMusic** | Analisis Binari & Pengesahan Versi | `DOCUMENTED` | [`SeeMusic v9.1.3.md`](https://github.com/AgentHitmanFaris/Crack/blob/Stable/SeeMusic/SeeMusic%20v9.1.3.md) |
-| **02. AnthemScore** | Pemprosesan Spektral & Audio-to-MIDI | `STANDBY` | [`AnthemScore`](https://github.com/AgentHitmanFaris/Crack/blob/Stable/AnthmeScore/6.4.0.md) |
+| **01. SeeMusic** | Analisis Binari & Pengesahan Versi | `DOCUMENTED` | [`SeeMusic`](https://github.com/AgentHitmanFaris/Crack/blob/Stable/SeeMusic/9.3.2.md) |
+| **02. AnthemScore** | Pemprosesan Spektral & Audio-to-MIDI | `DOCUMENTED` | [`AnthemScore`](https://github.com/AgentHitmanFaris/Crack/blob/Stable/AnthmeScore/6.4.0.md) |
 
 ---
 ### `0x03 // NOTA OPERASI`
